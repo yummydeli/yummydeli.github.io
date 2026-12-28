@@ -22,6 +22,7 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
 
 <span class='anchor' id='news'></span>
 # 🔥 News
+- *2026.12*: A paper is accepted by TMech!
 - *2026.06*: A paper is accepted by IJRR!
 - *2025.12*: I pass the Ph.D. confirmation test.
 - *2024.01*: I start my Ph.D. journey at MRS Lab, PolyU ISE.
