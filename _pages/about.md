@@ -67,6 +67,7 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
 # 🎖 Selected Services
 **Journal Reviewer**
 - IEEE Transactions on Automation Science and Engineering (T-ASE) (JCR Q1, IF: 6.4)
+- IEEE Robotics and Automation Letters (RAL) (JCR Q1, IF: 5.3)
 - Frontiers in Robotics and AI (JCR Q2, IF: 3.7)
 - Robotica (JCR Q3, IF: 2.9)
   
