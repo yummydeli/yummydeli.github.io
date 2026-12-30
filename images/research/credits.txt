@@ -63,3 +63,8 @@ Copyright © 2026 The Authors, some rights reserved; exclusive licensee American
 ral-framework.png
 Source: Yamei Li, Ruijian Ge, Aoji Zhu, Jiachi Zhao, Danjing Shi, Yinghan Sun, Yangmin Li, Lidong Yang, 'A Hierarchical Framework for Real-Time Path Planning of Microswarm in Dynamic Environments', IEEE Robotics and Automation Letters (2026), Figure 1. https://doi.org/10.1109/LRA.2026.3662530
 © IEEE 2026. Figure reproduced by its author on her personal academic website.
+
+
+tase-learning-scheme.png
+Source: Yamei Li, Ruijian Ge, Yun Wang, Yangmin Li, Lidong Yang, 'Machine Learning Achieves Accurate and Smooth Navigation Control for Microrobots', IEEE Transactions on Automation Science and Engineering (2026), Figure 3 (both panels: the learning-from-demonstration control scheme and LSTM architecture). https://doi.org/10.1109/TASE.2026.3650946
+© IEEE 2026. Original figure reproduced by its author on her personal academic website.

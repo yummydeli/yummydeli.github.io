@@ -29,14 +29,14 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
     <p style="font-size:.9em;line-height:1.5;margin:0 0 .6rem;color:#555;">Learning from demonstrations, efficient reinforcement learning, and physically interpretable policies for precise autonomous navigation.</p>
     <article style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding:.9rem 0;border-bottom:1px solid #eaeced;">
       <figure style="flex:0 1 260px;min-width:0;max-width:100%;margin:0 auto;text-align:center;align-self:center;">
-        <a href="{{ '/images/research/tase-framework.png' | relative_url }}" aria-label="Enlarge research figure: Learning-based navigation and closed-loop control architecture"><img src="{{ '/images/research/tase-framework.png' | relative_url }}" alt="Learning-based navigation and closed-loop control architecture" loading="lazy" style="width:100%;height:155px;object-fit:contain;display:block;background:#fff;border:1px solid #e4e7eb;border-radius:5px;padding:3px;box-sizing:border-box;"></a>
-        <figcaption style="font-size:.72em;line-height:1.4;margin:.22rem 0 0;color:#62686d;">T-ASE, Fig. 1 · © IEEE</figcaption>
+        <a href="{{ '/images/research/tase-learning-scheme.png' | relative_url }}" aria-label="Enlarge research figure: Learning from human demonstration, online trajectory tracking and stacked LSTM architecture"><img src="{{ '/images/research/tase-learning-scheme.png' | relative_url }}" alt="Learning from human demonstration, online trajectory tracking and stacked LSTM architecture" loading="lazy" style="width:100%;height:205px;object-fit:contain;display:block;background:#fff;border:1px solid #e4e7eb;border-radius:5px;padding:3px;box-sizing:border-box;"></a>
+        <figcaption style="font-size:.72em;line-height:1.4;margin:.22rem 0 0;color:#62686d;">T-ASE, Fig. 3 · © IEEE</figcaption>
       </figure>
       <div style="flex:1 1 260px;min-width:0;">
         <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1109/TASE.2026.3650946" style="color:inherit;text-decoration:none;">Machine Learning Achieves Accurate and Smooth Navigation Control for Microrobots</a></h3>
         <p style="font-size:.82em;line-height:1.45;margin:0 0 .23rem;"><strong>Yamei Li</strong>, Ruijian Ge, Yun Wang, Yangmin Li, Lidong Yang</p>
         <p style="font-size:.83em;line-height:1.4;margin:0 0 .35rem;color:#3e5c78;font-weight:600;">IEEE Transactions on Automation Science and Engineering (T-ASE), 2026</p>
-        <p style="font-size:.87em;line-height:1.5;margin:0 0 .3rem;">Learns smooth, precise control from expert demonstrations using a time-series network that captures historical states and actions. Validated in simulation and closed-loop microrobot experiments.</p>
+        <p style="font-size:.87em;line-height:1.5;margin:0 0 .3rem;">Learns smooth, precise control from expert demonstrations using a stacked LSTM that captures historical states and actions. Validated in simulation and closed-loop microrobot experiments.</p>
         <p style="font-size:.82em;line-height:1.45;margin:0 0 .3rem;"><strong>Extended from:</strong> <a href="https://doi.org/10.1109/IROS60139.2025.11247424">Learning-Based Motion Controller for Reconfigurable Microswarms</a> (IROS 2025, Oral).</p>
         <p style="font-size:.85em;margin:0;"><a href="https://doi.org/10.1109/TASE.2026.3650946">Journal Paper</a> · <a href="https://doi.org/10.1109/IROS60139.2025.11247424">Conference Paper</a></p>
       </div>
