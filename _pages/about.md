@@ -18,6 +18,8 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/lidong-yang) at the [Department of Industrial and Systems Engineering](https://www.polyu.edu.hk/ise/), The Hong Kong Polytechnic University, supervised by Prof. [Lidong Yang](https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/). Previously, I received my Master's degree from the [School of Mechanical Engineering](https://mefaculty.tongji.edu.cn/) at [Tongji University](https://www.tongji.edu.cn/), guided by Prof. [Yutian Zhu](https://mefaculty.tongji.edu.cn/info/1296/3243.htm).
 
+[**Curriculum Vitae (online)**]({{ '/cv/' | relative_url }})
+
 **Research focus:** AI for robot navigation and control in unstructured environments. My doctoral research uses magnetic microrobots as an experimental platform, and my broader interests include robot learning, motion planning and control, and embodied AI.
 
 <span class="anchor" id="research"></span>
