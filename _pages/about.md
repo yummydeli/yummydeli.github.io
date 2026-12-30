@@ -37,20 +37,8 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
         <p style="font-size:.82em;line-height:1.45;margin:0 0 .23rem;"><strong>Yamei Li</strong>, Ruijian Ge, Yun Wang, Yangmin Li, Lidong Yang</p>
         <p style="font-size:.83em;line-height:1.4;margin:0 0 .35rem;color:#3e5c78;font-weight:600;">IEEE Transactions on Automation Science and Engineering (T-ASE), 2026</p>
         <p style="font-size:.87em;line-height:1.5;margin:0 0 .3rem;">Learns smooth, precise control from expert demonstrations using a time-series network that captures historical states and actions. Validated in simulation and closed-loop microrobot experiments.</p>
-        <p style="font-size:.85em;margin:0;"><a href="https://doi.org/10.1109/TASE.2026.3650946">Paper</a></p>
-      </div>
-    </article>
-    <article style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding:.9rem 0;border-bottom:1px solid #eaeced;">
-      <figure style="flex:0 1 260px;min-width:0;max-width:100%;margin:0 auto;text-align:center;align-self:center;">
-        <a href="{{ '/images/research/iros-framework.png' | relative_url }}" aria-label="Enlarge research figure: Offline learning from human demonstrations and online trajectory tracking"><img src="{{ '/images/research/iros-framework.png' | relative_url }}" alt="Offline learning from human demonstrations and online trajectory tracking" loading="lazy" style="width:100%;height:155px;object-fit:contain;display:block;background:#fff;border:1px solid #e4e7eb;border-radius:5px;padding:3px;box-sizing:border-box;"></a>
-        <figcaption style="font-size:.72em;line-height:1.4;margin:.22rem 0 0;color:#62686d;">Author’s research presentation · LfD scheme</figcaption>
-      </figure>
-      <div style="flex:1 1 260px;min-width:0;">
-        <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1109/IROS60139.2025.11247424" style="color:inherit;text-decoration:none;">Learning-Based Motion Controller for Reconfigurable Microswarms</a></h3>
-        <p style="font-size:.82em;line-height:1.45;margin:0 0 .23rem;"><strong>Yamei Li</strong>, Yunxi Tang, Yun Wang, Yangmin Li, Lidong Yang</p>
-        <p style="font-size:.83em;line-height:1.4;margin:0 0 .35rem;color:#3e5c78;font-weight:600;">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2025 · Oral</p>
-        <p style="font-size:.87em;line-height:1.5;margin:0 0 .3rem;">Develops a demonstration-driven motion controller to adapt to unmodeled dynamics and disturbances in reconfigurable microswarms.</p>
-        <p style="font-size:.85em;margin:0;"><a href="https://doi.org/10.1109/IROS60139.2025.11247424">Paper</a></p>
+        <p style="font-size:.82em;line-height:1.45;margin:0 0 .3rem;"><strong>Extended from:</strong> <a href="https://doi.org/10.1109/IROS60139.2025.11247424">Learning-Based Motion Controller for Reconfigurable Microswarms</a> (IROS 2025, Oral).</p>
+        <p style="font-size:.85em;margin:0;"><a href="https://doi.org/10.1109/TASE.2026.3650946">Journal Paper</a> · <a href="https://doi.org/10.1109/IROS60139.2025.11247424">Conference Paper</a></p>
       </div>
     </article>
     <article style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding:.9rem 0;border-bottom:1px solid #eaeced;">
