@@ -11,7 +11,6 @@ noindex: true
 #online-cv h1{font-size:1.9em;line-height:1.2;margin:0 0 .3rem;padding:0;border:0}
 #online-cv .cv-subtitle{font-weight:600;font-size:1.02em;color:#52677b;margin:0 0 .45rem}
 #online-cv .cv-links{font-size:.9em;margin:.25rem 0 .75rem}
-#online-cv .cv-intro-nav{display:flex;flex-wrap:wrap;gap:.45rem 1rem;font-size:.87em;margin:1rem 0 1.45rem;padding:.7rem .8rem;border:1px solid #e2e6e9;border-radius:5px;background:#f8fafb}
 #online-cv h2{font-size:1.25em;font-weight:700;line-height:1.3;margin:1.7rem 0 .75rem;padding:0 0 .35rem;border-bottom:1px solid #b7c2cb;color:inherit;scroll-margin-top:80px}
 #online-cv h3{font-size:1em;margin:1.15rem 0 .5rem;color:#374d61}
 #online-cv p{margin:.35rem 0 .5rem}
@@ -25,8 +24,8 @@ noindex: true
 #online-cv .cv-publications a{white-space:nowrap}
 #online-cv .cv-topline{margin:0 0 .1rem}
 #online-cv .cv-label{font-weight:700}
-@media(max-width:600px){#online-cv .cv-row{grid-template-columns:minmax(0,1fr);gap:.15rem}#online-cv .cv-row .cv-date{text-align:left;white-space:normal}#online-cv h1{font-size:1.55em}#online-cv .cv-intro-nav{gap:.3rem .65rem}#online-cv .cv-publications{padding-left:1.45em}}
-@media print{#online-cv .cv-intro-nav{display:none}#online-cv{font-size:10pt}#online-cv h2{break-after:avoid}#online-cv .cv-row,#online-cv .cv-publications li{break-inside:avoid}}
+@media(max-width:600px){#online-cv .cv-row{grid-template-columns:minmax(0,1fr);gap:.15rem}#online-cv .cv-row .cv-date{text-align:left;white-space:normal}#online-cv h1{font-size:1.55em}#online-cv .cv-publications{padding-left:1.45em}}
+@media print{#online-cv{font-size:10pt}#online-cv h2{break-after:avoid}#online-cv .cv-row,#online-cv .cv-publications li{break-inside:avoid}}
 </style>
 
 <div id="online-cv">
@@ -36,17 +35,6 @@ noindex: true
     <p class="cv-links"><a href="{{ '/' | relative_url }}" target="_self">Homepage</a> · <a href="https://scholar.google.com/citations?user=TYkXesgAAAAJ">Google Scholar</a> · <a href="https://github.com/yummydeli">GitHub</a> · <a href="https://www.linkedin.com/in/yamei-li-8023aa100">LinkedIn</a> · <a href="mailto:yamei.li@connect.polyu.hk">Email</a></p>
     <p class="cv-note">Last updated: December 2026</p>
   </header>
-  <nav class="cv-intro-nav" aria-label="CV sections">
-    <a href="#background" target="_self">Background</a>
-    <a href="#research-interests" target="_self">Research Interests</a>
-    <a href="#work-experience" target="_self">Work Experience</a>
-    <a href="#cv-publications" target="_self">Publications</a>
-    <a href="#honors-awards" target="_self">Honors &amp; Awards</a>
-    <a href="#talks" target="_self">Talks</a>
-    <a href="#teaching" target="_self">Teaching</a>
-    <a href="#community-service" target="_self">Community Service</a>
-    <a href="#technical-skills" target="_self">Technical Skills</a>
-  </nav>
   <section aria-labelledby="background">
     <h2 id="background">Background</h2>
     <div class="cv-row">
