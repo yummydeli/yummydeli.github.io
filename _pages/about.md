@@ -92,7 +92,7 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
       <div style="flex:1 1 260px;min-width:0;">
         <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1109/LRA.2026.3662530" style="color:inherit;text-decoration:none;">A Hierarchical Framework for Real-Time Path Planning of Microswarm in Dynamic Environments</a></h3>
         <p style="font-size:.82em;line-height:1.45;margin:0 0 .23rem;"><strong>Yamei Li</strong>, Ruijian Ge, Aoji Zhu, et al.</p>
-        <p style="font-size:.83em;line-height:1.4;margin:0 0 .35rem;color:#3e5c78;font-weight:600;">IEEE Robotics and Automation Letters (RA-L), 2026 · ICRA Poster</p>
+        <p style="font-size:.83em;line-height:1.4;margin:0 0 .35rem;color:#3e5c78;font-weight:600;">IEEE Robotics and Automation Letters (RA-L), 2026 · ICRA 2026 Poster Presentation</p>
         <p style="font-size:.87em;line-height:1.5;margin:0 0 .3rem;">Introduces hierarchical D-RRT* with adaptive step sizes, local targets and turning-aware path generation for efficient real-time replanning around dynamic obstacles.</p>
         <p style="font-size:.85em;margin:0;"><a href="https://doi.org/10.1109/LRA.2026.3662530">Paper</a></p>
       </div>
@@ -145,7 +145,7 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
 - **A Hierarchical Framework for Real-Time Path Planning of Microswarm in Dynamic Environments**<br>
   **Yamei Li**, Ruijian Ge, Aoji Zhu, Jiachi Zhao, Danjing Shi, Yinghan Sun, Yangmin Li, Lidong Yang<br>
   IEEE Robotics and Automation Letters (RA-L), 2026. (JCR Q1, IF: 5.3)<br>
-  (**ICRA 2026 Poster**, <span style="color:#d32f2f">**IEEE ICRA RAS Travel Grant Award**</span>)<br>
+  (**ICRA 2026 Poster Presentation**, <span style="color:#d32f2f">**IEEE ICRA RAS Travel Grant Award**</span>)<br>
   [Paper](https://ieeexplore.ieee.org/document/11373829)
 - **Automated Magnetic Microrobot Control: From Mathematical Modeling to Machine Learning**<br>
   **Yamei Li**, Yingxin Huo, Xiangyu Chu, Lidong Yang<br>
