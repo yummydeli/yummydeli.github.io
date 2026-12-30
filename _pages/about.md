@@ -16,9 +16,51 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/lidong-yang) at the [Department of Industrial and Systems Engineering](https://www.polyu.edu.hk/ise/), Hong Kong PolyTechnic University, supervised by Prof. [Lidong Yang](https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/). Previously, I received my Master's degree from the [School of Mechanical Engineering](https://mefaculty.tongji.edu.cn/) at [Tongji University](https://www.tongji.edu.cn/), guided by Prof. [Yutian Zhu](https://mefaculty.tongji.edu.cn/info/1296/3243.htm).
+I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/lidong-yang) at the [Department of Industrial and Systems Engineering](https://www.polyu.edu.hk/ise/), The Hong Kong Polytechnic University, supervised by Prof. [Lidong Yang](https://www.polyu.edu.hk/ise/people/academic-staff/lidong-yang/). Previously, I received my Master's degree from the [School of Mechanical Engineering](https://mefaculty.tongji.edu.cn/) at [Tongji University](https://www.tongji.edu.cn/), guided by Prof. [Yutian Zhu](https://mefaculty.tongji.edu.cn/info/1296/3243.htm).
 
-**Recent focus:** AI-Driven Magnetic Micro/nanorobot navigation and control.
+**Research focus:** AI for robot navigation and control in unstructured environments. My doctoral research uses magnetic microrobots as an experimental platform, and my broader interests include robot learning, motion planning and control, and embodied AI.
+
+<span class="anchor" id="research"></span>
+# Research Interests
+
+<div style="display:flex;flex-direction:column;gap:16px;margin:18px 0 24px;">
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:14px 0;border-bottom:1px solid #e4e7eb;">
+    <div style="flex:0 1 240px;min-width:180px;margin:0 auto;">
+      <a href="https://doi.org/10.1038/s42256-026-01305-w"><img src="{{ '/images/research/learning-navigation.png' | relative_url }}" alt="Framework showing parallel simulation and PPO policy training" loading="lazy" style="width:100%;height:auto;display:block;border-radius:4px;"></a>
+      <small>Parallel simulation and PPO training — <a href="https://github.com/yinghansun/mr-nav">NMI project</a>.</small>
+    </div>
+    <div style="flex:1 1 240px;min-width:180px;">
+      <h3 style="margin:0 0 6px;">Learning-Based Navigation</h3>
+      <p style="margin:0 0 7px;">Learning from demonstrations and reinforcement learning for precise, smooth navigation, efficient policy training, and interpretable control.</p>
+      <small>Representative work: <a href="https://doi.org/10.1109/TASE.2026.3650946">T-ASE</a> · <a href="https://ieeexplore.ieee.org/abstract/document/11247424">IROS</a> · <a href="https://doi.org/10.1038/s42256-026-01305-w">Nature Machine Intelligence</a> · <a href="https://doi.org/10.1126/sciadv.aef7326">Science Advances</a></small>
+    </div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:14px 0;border-bottom:1px solid #e4e7eb;">
+    <div style="flex:0 1 240px;min-width:180px;margin:0 auto;">
+      <a href="https://doi.org/10.1177/02783649261462583"><img src="{{ '/images/research/constrained-navigation.jpg' | relative_url }}" alt="Experimental snapshots of microswarm navigation among moving obstacles" loading="lazy" style="width:100%;height:auto;display:block;border-radius:4px;"></a>
+      <small>Navigation with dynamic obstacles — <a href="https://doi.org/10.1177/02783649261462583">IJRR, Fig. 16</a> (CC BY-NC 4.0).</small>
+    </div>
+    <div style="flex:1 1 240px;min-width:180px;">
+      <h3 style="margin:0 0 6px;">Safe and Constrained Navigation</h3>
+      <p style="margin:0 0 7px;">Real-time motion planning and control under physical actuation constraints, with adaptive replanning in dynamic environments.</p>
+      <small>Representative work: <a href="https://doi.org/10.1177/02783649261462583">IJRR</a> · <a href="https://ieeexplore.ieee.org/document/11373829">RA-L</a></small>
+    </div>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:14px 0;">
+    <div style="flex:0 1 240px;min-width:180px;margin:0 auto;">
+      <a href="https://doi.org/10.1177/02783649261462583"><img src="{{ '/images/research/shape-adaptation.jpg' | relative_url }}" alt="Published navigation experiments showing swarm shape adaptation in vessel-like channels" loading="lazy" style="width:100%;height:auto;display:block;border-radius:4px;"></a>
+      <small>Related adaptive-shape experiment — <a href="https://doi.org/10.1177/02783649261462583">IJRR, Fig. 15</a> (CC BY-NC 4.0).</small>
+    </div>
+    <div style="flex:1 1 240px;min-width:180px;">
+      <h3 style="margin:0 0 6px;">Swarm Shape Control</h3>
+      <p style="margin:0 0 7px;">Online distribution planning and data-driven shape control to adapt reconfigurable microrobot swarms to complex geometric environments.</p>
+      <small>Representative work: <a href="https://doi.org/10.1109/TMECH.2026.3761948">T-MECH</a> (accepted)</small>
+    </div>
+  </div>
+</div>
+
+
+<small><a href="{{ '/images/research/credits.txt' | relative_url }}">Research image credits and licenses</a></small>
 
 <span class='anchor' id='news'></span>
 # 🔥 News
@@ -28,40 +70,46 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
 - *2024.01*: I start my Ph.D. journey at MRS Lab, PolyU ISE.
 
 <span class='anchor' id='publications'></span>
-# 📝 Selected Publications 
+# 📝 Selected Publications
 (†: equal contribution)<br>
 
 **Journal**
 - **Actuation-Constrained Control Framework for Optimal Microswarm Navigation with Swarm Stability Guarantee**<br>
   Xiangyu Chu†, **Yamei Li**†, Yunxi Tang, Yangmin Li, Lidong Yang<br>
   The International Journal of Robotics Research (IJRR), 2026. (JCR Q1, IF: 5.0)<br>
+  [Paper](https://doi.org/10.1177/02783649261462583)
 - **Rapid Online Distribution Planning and Data-Driven Shape Control for Reconfigurable Magnetic Microswarms**<br>
   **Yamei Li**, Jiachi Zhao, Danjing Shi, Yun Wang, Yangmin Li, Lidong Yang<br>
-  IEEE/ASME Transactions on Mechatronics (T-Mech), 2026. (JCR Q1, IF: 6.3)<br>
-- **Physics-constrained Learning Framework for Trustworthy Microrobot Navigation Autonomy**<br>
-   Jiachi Zhao, **Yamei Li**, Yinghan Sun, Yun wang, Aoji Zhu, Danjing Shi, Xiang Li, Qing Chen, Chunhui Yuan, Antoine Ferreira, Li Zhang, Kai-Leung Yung, Lidong Yang<br>
-   Science Advances, 2026. (JCR Q1, IF: 12.5)<br>
+  IEEE/ASME Transactions on Mechatronics (T-MECH), 2026 (accepted). (JCR Q1, IF: 6.3)<br>
+  [DOI](https://doi.org/10.1109/TMECH.2026.3761948)
 - **Machine Learning Achieves Accurate and Smooth Navigation Control for Microrobots**<br>
   **Yamei Li**, Ruijian Ge, Yun Wang, Yangmin Li, Lidong Yang<br>
   IEEE Transactions on Automation Science and Engineering (T-ASE), 2026. (JCR Q1, IF: 6.4)<br>
-  (**IROS 2025 Oral**)
+  [Paper](https://doi.org/10.1109/TASE.2026.3650946)
 - **A Hierarchical Framework for Real-Time Path Planning of Microswarm in Dynamic Environments**<br>
-   **Yamei Li**, Ruijian Ge, Aoji Zhu, Jiachi Zhao, Danjing Shi, Yangmin Li, Lidong Yang<br>
-   IEEE Robotics and Automation Letters (RAL), 2026. (JCR Q1, IF: 5.3)<br>
-   (**ICRA 2026 Poster**, <span style="color:#d32f2f">**IEEE ICRA RAS Travel Grant Award**</span>)
+  **Yamei Li**, Ruijian Ge, Aoji Zhu, Jiachi Zhao, Danjing Shi, Yinghan Sun, Yangmin Li, Lidong Yang<br>
+  IEEE Robotics and Automation Letters (RA-L), 2026. (JCR Q1, IF: 5.3)<br>
+  (**ICRA 2026 Poster**, <span style="color:#d32f2f">**IEEE ICRA RAS Travel Grant Award**</span>)<br>
+  [Paper](https://ieeexplore.ieee.org/document/11373829)
 - **Automated Magnetic Microrobot Control: From Mathematical Modeling to Machine Learning**<br>
-   **Yamei Li**, Yingxin Huo, Xiangyu Chu, Yangmin Li, Lidong Yang<br>
-   Mathematics, 2025. (JCR Q1, IF: 2.2)<br>
+  **Yamei Li**, Yingxin Huo, Xiangyu Chu, Lidong Yang<br>
+  Mathematics, 2024. (JCR Q1, IF: 2.2)<br>
+  [Paper](https://doi.org/10.3390/math12142180)
 - **Minute-Scale Training for Microrobot Navigation**<br>
-   Yinghan Sun, Aoji Zhu, Xiang Ji, **Yamei Li**, Jiachi Zhao, Yun Wang, Li Zhang, Huijun Gao, Lidong Yang. 
-   Nature Machine Intelligence. 2026. (JCR Q1, IF: 29.8)
+  Yinghan Sun, Aoji Zhu, Xiang Ji, **Yamei Li**, Jiachi Zhao, Yun Wang, Li Zhang, Huijun Gao, Lidong Yang<br>
+  Nature Machine Intelligence, 2026. (JCR Q1, IF: 29.8)<br>
+  [Paper](https://doi.org/10.1038/s42256-026-01305-w) · [Code](https://github.com/yinghansun/mr-nav)
+- **Physics-Constrained Learning Framework for Trustworthy Microrobot Navigation Autonomy**<br>
+  Jiachi Zhao, **Yamei Li**, Yinghan Sun, Yun Wang, Aoji Zhu, Danjing Shi, Xiang Li, Qing Chen, Chunhui Yuan, Antoine Ferreira, Li Zhang, Kai-Leung Yung, Lidong Yang<br>
+  Science Advances, 2026. (JCR Q1, IF: 12.5)<br>
+  [Paper](https://doi.org/10.1126/sciadv.aef7326) · [Code](https://github.com/jiachizhao/PhysicsConstrainedLearningforMicrorobots)
 
-   
 **Conference**
 - **Learning-Based Motion Controller for Reconfigurable Microswarms**<br>
   **Yamei Li**, Yunxi Tang, Yun Wang, Yangmin Li, Lidong Yang<br>
-   IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hangzhou, China, 2025. (**Oral**)
-  <span style="color:#d32f2f">(**IEEE IROS RAS Travel Grant Award**)</span>
+  IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hangzhou, China, 2025. (**Oral**)
+  <span style="color:#d32f2f">(**IEEE IROS RAS Travel Grant Award**)</span><br>
+  [Paper](https://ieeexplore.ieee.org/abstract/document/11247424)
 
 <span class='anchor' id='services'></span>
 # 🎖 Selected Services

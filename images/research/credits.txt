@@ -1,0 +1,39 @@
+Research visual credits
+
+learning-navigation.png
+Source: Yinghan Sun et al., 'Minute-scale training for microrobot navigation', Nature Machine Intelligence (2026), associated project repository: https://github.com/yinghansun/mr-nav/blob/main/assets/framework.png
+The project repository includes the following BSD 3-Clause license. The original image is reproduced without alteration.
+
+BSD 3-Clause License
+
+Copyright (c) 2025, Yinghan Sun
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+constrained-navigation.jpg and shape-adaptation.jpg
+Source: Xiangyu Chu, Yamei Li, Yunxi Tang, Yangmin Li, and Lidong Yang (2026), 'Actuation-constrained control framework for optimal microswarm navigation with swarm stability guarantee', The International Journal of Robotics Research, Figures 16 and 15 respectively. https://doi.org/10.1177/02783649261462583
+© The Authors 2026. Distributed under Creative Commons Attribution-NonCommercial 4.0 International, https://creativecommons.org/licenses/by-nc/4.0/. The figures are reproduced without alteration as supplied by the publisher; Figure 15 retains the original article's DSA source attribution. They illustrate related published experiments, not results claimed for the separate accepted T-MECH paper.
