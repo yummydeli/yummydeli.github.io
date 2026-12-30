@@ -46,3 +46,20 @@ Source: Xiangyu Chu, Yamei Li, Yunxi Tang, Yangmin Li, and Lidong Yang (2026), '
 shape-framework.png
 Source: Yamei Li, Jiachi Zhao, Danjing Shi, Yun Wang, Yangmin Li, and Lidong Yang, 'Rapid Online Distribution Planning and Data-Driven Shape Control for Reconfigurable Magnetic Microswarms', IEEE/ASME Transactions on Mechatronics (accepted, 2026), Figure 7 of the author manuscript. https://doi.org/10.1109/TMECH.2026.3761948
 © IEEE 2026. Author's manuscript figure reproduced by the author on her personal academic website; the publisher's version of record is not reproduced. All other reuse rights are reserved.
+
+
+tase-framework.png
+Source: Yamei Li, Ruijian Ge, Yun Wang, Yangmin Li, Lidong Yang, 'Machine Learning Achieves Accurate and Smooth Navigation Control for Microrobots', IEEE Transactions on Automation Science and Engineering (2026), Figure 1. https://doi.org/10.1109/TASE.2026.3650946
+© IEEE 2026. Figure reproduced by its author on her personal academic website.
+
+iros-framework.png
+Source: Yamei Li's own research presentation, 'Imitation learning-based motion control | Control scheme', illustrating the shared learning-from-demonstration research line associated with 'Learning-Based Motion Controller for Reconfigurable Microswarms', IEEE/RSJ International Conference on Intelligent Robots and Systems (2025). https://doi.org/10.1109/IROS60139.2025.11247424
+The image is cropped from the author's presentation, not identified as a figure reproduced from the conference proceedings.
+
+sa-framework.png
+Source: Jiachi Zhao, Yamei Li, Yinghan Sun et al., 'Physics-constrained learning framework for trustworthy microrobot navigation autonomy', Science Advances 12, eaef7326 (2026), Figure 1B. https://doi.org/10.1126/sciadv.aef7326
+Copyright © 2026 The Authors, some rights reserved; exclusive licensee American Association for the Advancement of Science. CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/. Cropped to panel B; no change to the framework itself.
+
+ral-framework.png
+Source: Yamei Li, Ruijian Ge, Aoji Zhu, Jiachi Zhao, Danjing Shi, Yinghan Sun, Yangmin Li, Lidong Yang, 'A Hierarchical Framework for Real-Time Path Planning of Microswarm in Dynamic Environments', IEEE Robotics and Automation Letters (2026), Figure 1. https://doi.org/10.1109/LRA.2026.3662530
+© IEEE 2026. Figure reproduced by its author on her personal academic website.
