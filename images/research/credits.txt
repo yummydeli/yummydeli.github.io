@@ -37,3 +37,12 @@ OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 constrained-navigation.jpg and shape-adaptation.jpg
 Source: Xiangyu Chu, Yamei Li, Yunxi Tang, Yangmin Li, and Lidong Yang (2026), 'Actuation-constrained control framework for optimal microswarm navigation with swarm stability guarantee', The International Journal of Robotics Research, Figures 16 and 15 respectively. https://doi.org/10.1177/02783649261462583
 © The Authors 2026. Distributed under Creative Commons Attribution-NonCommercial 4.0 International, https://creativecommons.org/licenses/by-nc/4.0/. The figures are reproduced without alteration as supplied by the publisher; Figure 15 retains the original article's DSA source attribution. They illustrate related published experiments, not results claimed for the separate accepted T-MECH paper.
+
+
+constrained-framework.png
+Source: Xiangyu Chu, Yamei Li, Yunxi Tang, Yangmin Li, and Lidong Yang (2026), 'Actuation-constrained control framework for optimal microswarm navigation with swarm stability guarantee', The International Journal of Robotics Research, Figure 5. https://doi.org/10.1177/02783649261462583
+© The Authors 2026. CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/. Original figure reproduced without alteration.
+
+shape-framework.png
+Source: Yamei Li, Jiachi Zhao, Danjing Shi, Yun Wang, Yangmin Li, and Lidong Yang, 'Rapid Online Distribution Planning and Data-Driven Shape Control for Reconfigurable Magnetic Microswarms', IEEE/ASME Transactions on Mechatronics (accepted, 2026), Figure 7 of the author manuscript. https://doi.org/10.1109/TMECH.2026.3761948
+© IEEE 2026. Author's manuscript figure reproduced by the author on her personal academic website; the publisher's version of record is not reproduced. All other reuse rights are reserved.

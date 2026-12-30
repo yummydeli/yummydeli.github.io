@@ -37,8 +37,8 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
   </div>
   <div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:14px 0;border-bottom:1px solid #e4e7eb;">
     <div style="flex:0 1 240px;min-width:180px;margin:0 auto;">
-      <a href="https://doi.org/10.1177/02783649261462583"><img src="{{ '/images/research/constrained-navigation.jpg' | relative_url }}" alt="Experimental snapshots of microswarm navigation among moving obstacles" loading="lazy" style="width:100%;height:auto;display:block;border-radius:4px;"></a>
-      <small>Navigation with dynamic obstacles — <a href="https://doi.org/10.1177/02783649261462583">IJRR, Fig. 16</a> (CC BY-NC 4.0).</small>
+      <a href="{{ '/images/research/constrained-framework.png' | relative_url }}"><img src="{{ '/images/research/constrained-framework.png' | relative_url }}" alt="Actuation-constrained trajectory planning and tracking control framework" loading="lazy" style="width:100%;height:auto;display:block;border-radius:4px;"></a>
+      <small>Actuation-constrained control framework — <a href="https://doi.org/10.1177/02783649261462583">IJRR, Fig. 5</a> (CC BY-NC 4.0).</small>
     </div>
     <div style="flex:1 1 240px;min-width:180px;">
       <h3 style="margin:0 0 6px;">Safe and Constrained Navigation</h3>
@@ -48,8 +48,8 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
   </div>
   <div style="display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:14px 0;">
     <div style="flex:0 1 240px;min-width:180px;margin:0 auto;">
-      <a href="https://doi.org/10.1177/02783649261462583"><img src="{{ '/images/research/shape-adaptation.jpg' | relative_url }}" alt="Published navigation experiments showing swarm shape adaptation in vessel-like channels" loading="lazy" style="width:100%;height:auto;display:block;border-radius:4px;"></a>
-      <small>Related adaptive-shape experiment — <a href="https://doi.org/10.1177/02783649261462583">IJRR, Fig. 15</a> (CC BY-NC 4.0).</small>
+      <a href="{{ '/images/research/shape-framework.png' | relative_url }}"><img src="{{ '/images/research/shape-framework.png' | relative_url }}" alt="CMA-ES online distribution planning and data-driven MLP and Transformer shape control framework" loading="lazy" style="width:100%;height:auto;display:block;border-radius:4px;"></a>
+      <small>Distribution planning and shape control framework — <a href="https://doi.org/10.1109/TMECH.2026.3761948">T-MECH, Fig. 7</a> (author manuscript; © IEEE).</small>
     </div>
     <div style="flex:1 1 240px;min-width:180px;">
       <h3 style="margin:0 0 6px;">Swarm Shape Control</h3>
