@@ -52,7 +52,7 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
         <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1038/s42256-026-01305-w" style="color:inherit;text-decoration:none;">Minute-Scale Training for Microrobot Navigation</a></h3>
         <p style="font-size:.82em;line-height:1.45;margin:0 0 .23rem;">Yinghan Sun, Aoji Zhu, Xiang Ji, <strong>Yamei Li</strong>, et al.</p>
         <p style="font-size:.83em;line-height:1.4;margin:0 0 .35rem;color:#3e5c78;font-weight:600;">Nature Machine Intelligence, 2026</p>
-        <p style="font-size:.87em;line-height:1.5;margin:0 0 .3rem;">The team combines vectorized simulation and reward design to train effective navigation policies in under ten minutes, with zero-shot transfer across microrobot types. My contribution: experimental validation.</p>
+        <p style="font-size:.87em;line-height:1.5;margin:0 0 .3rem;">The team combines vectorized simulation and reward design to train effective navigation policies in under ten minutes, with zero-shot transfer across microrobot types.</p>
         <p style="font-size:.85em;margin:0;"><a href="https://doi.org/10.1038/s42256-026-01305-w">Paper</a> · <a href="https://github.com/yinghansun/mr-nav">Code</a> · <a href="https://doi.org/10.5281/zenodo.21719761">Dataset</a></p>
       </div>
     </article>
