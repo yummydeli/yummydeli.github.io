@@ -65,7 +65,7 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
         <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1126/sciadv.aef7326" style="color:inherit;text-decoration:none;">Physics-Constrained Learning Framework for Trustworthy Microrobot Navigation Autonomy</a></h3>
         <p style="font-size:.82em;line-height:1.45;margin:0 0 .23rem;">Jiachi Zhao, <strong>Yamei Li</strong>, Yinghan Sun, et al.</p>
         <p style="font-size:.83em;line-height:1.4;margin:0 0 .35rem;color:#3e5c78;font-weight:600;">Science Advances, 2026</p>
-        <p style="font-size:.87em;line-height:1.5;margin:0 0 .3rem;">The framework embeds kinematic monotonicity and safety rules into neural planning and control, producing interpretable navigation decisions. My contribution: software and validation.</p>
+        <p style="font-size:.87em;line-height:1.5;margin:0 0 .3rem;">The framework embeds kinematic monotonicity and safety rules into neural planning and control, producing interpretable navigation decisions.</p>
         <p style="font-size:.85em;margin:0;"><a href="https://doi.org/10.1126/sciadv.aef7326">Paper</a> · <a href="https://github.com/jiachizhao/PhysicsConstrainedLearningforMicrorobots">Code</a></p>
       </div>
     </article>
