@@ -32,7 +32,6 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
     <article style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding:.9rem 0;border-bottom:1px solid #eaeced;">
       <figure style="flex:0 1 260px;min-width:0;max-width:100%;margin:0 auto;text-align:center;align-self:center;">
         <a href="{{ '/images/research/tase-learning-scheme.png' | relative_url }}" aria-label="Enlarge research figure: Learning from human demonstration, online trajectory tracking and stacked LSTM architecture"><img src="{{ '/images/research/tase-learning-scheme.png' | relative_url }}" alt="Learning from human demonstration, online trajectory tracking and stacked LSTM architecture" loading="lazy" style="width:100%;height:205px;object-fit:contain;display:block;background:#fff;border:1px solid #e4e7eb;border-radius:5px;padding:3px;box-sizing:border-box;"></a>
-        <figcaption style="font-size:.72em;line-height:1.4;margin:.22rem 0 0;color:#62686d;">T-ASE, Fig. 3 · © IEEE</figcaption>
       </figure>
       <div style="flex:1 1 260px;min-width:0;">
         <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1109/TASE.2026.3650946" style="color:inherit;text-decoration:none;">Machine Learning Achieves Accurate and Smooth Navigation Control for Microrobots</a></h3>
@@ -46,7 +45,6 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
     <article style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding:.9rem 0;border-bottom:1px solid #eaeced;">
       <figure style="flex:0 1 260px;min-width:0;max-width:100%;margin:0 auto;text-align:center;align-self:center;">
         <a href="{{ '/images/research/learning-navigation.png' | relative_url }}" aria-label="Enlarge research figure: Parallel simulation and PPO policy training framework"><img src="{{ '/images/research/learning-navigation.png' | relative_url }}" alt="Parallel simulation and PPO policy training framework" loading="lazy" style="width:100%;height:155px;object-fit:contain;display:block;background:#fff;border:1px solid #e4e7eb;border-radius:5px;padding:3px;box-sizing:border-box;"></a>
-        <figcaption style="font-size:.72em;line-height:1.4;margin:.22rem 0 0;color:#62686d;">NMI project framework</figcaption>
       </figure>
       <div style="flex:1 1 260px;min-width:0;">
         <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1038/s42256-026-01305-w" style="color:inherit;text-decoration:none;">Minute-Scale Training for Microrobot Navigation</a></h3>
@@ -59,7 +57,6 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
     <article style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding:.9rem 0;">
       <figure style="flex:0 1 260px;min-width:0;max-width:100%;margin:0 auto;text-align:center;align-self:center;">
         <a href="{{ '/images/research/sa-framework.png' | relative_url }}" aria-label="Enlarge research figure: Physics-constrained image processing, global and local planning, and explainable motion control"><img src="{{ '/images/research/sa-framework.png' | relative_url }}" alt="Physics-constrained image processing, global and local planning, and explainable motion control" loading="lazy" style="width:100%;height:155px;object-fit:contain;display:block;background:#fff;border:1px solid #e4e7eb;border-radius:5px;padding:3px;box-sizing:border-box;"></a>
-        <figcaption style="font-size:.72em;line-height:1.4;margin:.22rem 0 0;color:#62686d;">Science Advances, Fig. 1B · CC BY-NC 4.0</figcaption>
       </figure>
       <div style="flex:1 1 260px;min-width:0;">
         <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1126/sciadv.aef7326" style="color:inherit;text-decoration:none;">Physics-Constrained Learning Framework for Trustworthy Microrobot Navigation Autonomy</a></h3>
@@ -76,7 +73,6 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
     <article style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding:.9rem 0;border-bottom:1px solid #eaeced;">
       <figure style="flex:0 1 260px;min-width:0;max-width:100%;margin:0 auto;text-align:center;align-self:center;">
         <a href="{{ '/images/research/constrained-framework.png' | relative_url }}" aria-label="Enlarge research figure: Constrained DDP trajectory planner and nonholonomic MPC feedback controller"><img src="{{ '/images/research/constrained-framework.png' | relative_url }}" alt="Constrained DDP trajectory planner and nonholonomic MPC feedback controller" loading="lazy" style="width:100%;height:155px;object-fit:contain;display:block;background:#fff;border:1px solid #e4e7eb;border-radius:5px;padding:3px;box-sizing:border-box;"></a>
-        <figcaption style="font-size:.72em;line-height:1.4;margin:.22rem 0 0;color:#62686d;">IJRR, Fig. 5 · CC BY-NC 4.0</figcaption>
       </figure>
       <div style="flex:1 1 260px;min-width:0;">
         <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1177/02783649261462583" style="color:inherit;text-decoration:none;">Actuation-Constrained Control Framework for Optimal Microswarm Navigation with Swarm Stability Guarantee</a></h3>
@@ -89,7 +85,6 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
     <article style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding:.9rem 0;">
       <figure style="flex:0 1 260px;min-width:0;max-width:100%;margin:0 auto;text-align:center;align-self:center;">
         <a href="{{ '/images/research/ral-framework.png' | relative_url }}" aria-label="Enlarge research figure: Schematic of dynamic step-size adjustment, local target selection and D-RRT* path generation"><img src="{{ '/images/research/ral-framework.png' | relative_url }}" alt="Schematic of dynamic step-size adjustment, local target selection and D-RRT* path generation" loading="lazy" style="width:100%;height:155px;object-fit:contain;display:block;background:#fff;border:1px solid #e4e7eb;border-radius:5px;padding:3px;box-sizing:border-box;"></a>
-        <figcaption style="font-size:.72em;line-height:1.4;margin:.22rem 0 0;color:#62686d;">RA-L, Fig. 1 · © IEEE</figcaption>
       </figure>
       <div style="flex:1 1 260px;min-width:0;">
         <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1109/LRA.2026.3662530" style="color:inherit;text-decoration:none;">A Hierarchical Framework for Real-Time Path Planning of Microswarm in Dynamic Environments</a></h3>
@@ -106,7 +101,6 @@ I am currently a Ph.D. Candidate at the [MRS Lab](https://www.x-mol.com/groups/l
     <article style="display:flex;flex-wrap:wrap;align-items:center;gap:1rem;padding:.9rem 0;">
       <figure style="flex:0 1 260px;min-width:0;max-width:100%;margin:0 auto;text-align:center;align-self:center;">
         <a href="{{ '/images/research/shape-framework.png' | relative_url }}" aria-label="Enlarge research figure: CMA-ES distribution planner, static MLP and dynamic Transformer shape controller"><img src="{{ '/images/research/shape-framework.png' | relative_url }}" alt="CMA-ES distribution planner, static MLP and dynamic Transformer shape controller" loading="lazy" style="width:100%;height:155px;object-fit:contain;display:block;background:#fff;border:1px solid #e4e7eb;border-radius:5px;padding:3px;box-sizing:border-box;"></a>
-        <figcaption style="font-size:.72em;line-height:1.4;margin:.22rem 0 0;color:#62686d;">T-MECH, Fig. 7 · Author manuscript; © IEEE</figcaption>
       </figure>
       <div style="flex:1 1 260px;min-width:0;">
         <h3 style="font-size:1em;line-height:1.35;margin:0 0 .25rem;"><a href="https://doi.org/10.1109/TMECH.2026.3761948" style="color:inherit;text-decoration:none;">Rapid Online Distribution Planning and Data-Driven Shape Control for Reconfigurable Magnetic Microswarms</a></h3>
